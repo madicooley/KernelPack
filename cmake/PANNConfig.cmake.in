@@ -1,0 +1,7 @@
+
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(Torch)
+
+INCLUDE(${CMAKE_CURRENT_LIST_DIR}/PANNTargets.cmake)
